@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-29T22:22:19 IST" name="Default suite" finished-at="2025-11-29T22:22:25 IST" duration-ms="5784">
+    <groups>
+    </groups>
+    <test started-at="2025-11-29T22:22:19 IST" name="Default test" finished-at="2025-11-29T22:22:25 IST" duration-ms="5784">
+      <class name="extentprgrm.Extentreportsprgm">
+        <test-method is-config="true" signature="beftest()[pri:0, instance:extentprgrm.Extentreportsprgm@79079097]" started-at="2025-11-29T22:22:19 IST" name="beftest" finished-at="2025-11-29T22:22:22 IST" duration-ms="3023" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beftest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:extentprgrm.Extentreportsprgm@79079097]" started-at="2025-11-29T22:22:22 IST" name="setup" finished-at="2025-11-29T22:22:23 IST" duration-ms="1000" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="buttontextverification()[pri:0, instance:extentprgrm.Extentreportsprgm@79079097]" started-at="2025-11-29T22:22:23 IST" name="buttontextverification" finished-at="2025-11-29T22:22:24 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- buttontextverification -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:extentprgrm.Extentreportsprgm@79079097]" started-at="2025-11-29T22:22:24 IST" name="browserclose" finished-at="2025-11-29T22:22:24 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=buttontextverification status=SUCCESS method=Extentreportsprgm.buttontextverification()[pri:0, instance:extentprgrm.Extentreportsprgm@79079097] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:extentprgrm.Extentreportsprgm@79079097]" started-at="2025-11-29T22:22:24 IST" name="setup" finished-at="2025-11-29T22:22:25 IST" duration-ms="1271" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="fbtitleverification()[pri:0, instance:extentprgrm.Extentreportsprgm@79079097]" started-at="2025-11-29T22:22:25 IST" name="fbtitleverification" finished-at="2025-11-29T22:22:25 IST" duration-ms="16" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Facebook – log in or sign up] but found [Facebook - log in or]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Facebook – log in or sign up] but found [Facebook - log in or]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at extentprgrm.Extentreportsprgm.fbtitleverification(Extentreportsprgm.java:57)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fbtitleverification -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:extentprgrm.Extentreportsprgm@79079097]" started-at="2025-11-29T22:22:25 IST" name="browserclose" finished-at="2025-11-29T22:22:25 IST" duration-ms="113" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=fbtitleverification status=FAILURE method=Extentreportsprgm.fbtitleverification()[pri:0, instance:extentprgrm.Extentreportsprgm@79079097] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:extentprgrm.Extentreportsprgm@79079097]" started-at="2025-11-29T22:22:25 IST" name="teardown" finished-at="2025-11-29T22:22:25 IST" duration-ms="299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- extentprgrm.Extentreportsprgm -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
